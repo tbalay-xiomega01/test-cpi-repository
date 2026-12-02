@@ -1,6 +1,6 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: IF002-POC-CICD
+Bundle-Name: IF002-POC-CICD_QAS
 Bundle-SymbolicName: IF002-POC-CICD; singleton:=true
 Bundle-Version: 1.0.1
 SAP-BundleType: IntegrationFlow
